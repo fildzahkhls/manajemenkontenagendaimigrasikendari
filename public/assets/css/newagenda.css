@@ -1,0 +1,98 @@
+/* =============== NEW AGENDA ================= */
+:root {
+    --primary: #0b4fad;
+    --primary-light: #eef3ff;
+}
+
+.newagenda-body {
+    background: linear-gradient(180deg, #f7f9ff, #eef1f7);
+    font-family: "Segoe UI", Arial, sans-serif;
+    min-height: 100vh;
+    overflow-y: auto;
+}
+
+/* Container */
+.agenda-form-container {
+    width: 60%;
+    max-width: 900px;
+    background: #ffffff;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* Header */
+.agenda-form-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.agenda-form-header h2 {
+    font-size: 22px;
+    color: var(--primary);
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Back button */
+.agenda-back-btn {
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 14px;
+    border-radius: 10px;
+    background: #eef3ff;
+    color: var(--primary);
+    transition: .2s ease;
+}
+
+.agenda-back-btn:hover {
+    background: #dbe6ff;
+}
+
+/* Form */
+.agenda-form-container label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #444;
+}
+
+.agenda-form-container input,
+.agenda-form-container textarea,
+.agenda-form-container select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #d3dcef;
+    font-size: 15px;
+    outline: none;
+    transition: .2s;
+}
+
+.agenda-form-container input:focus,
+.agenda-form-container textarea:focus,
+.agenda-form-container select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 6px rgba(11,79,173,0.25);
+}
+
+/* Submit */
+.agenda-submit-btn {
+    margin-top: 24px;
+    padding: 12px 20px;
+    background: var(--primary);
+    border: none;
+    color: white;
+    font-size: 15px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.agenda-submit-btn:hover {
+    background: #0a3f8c;
+}
